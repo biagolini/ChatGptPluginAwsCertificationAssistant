@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aws-certified-devops-engineer-professional-dop-c02",
+  "version": "1.2.5",
+  "description": "Assistente modular para preparação de todas as certificações AWS, com seleção por nível e módulos especializados de revisão, resumo e discussão técnica.",
+  "author": {"name": "Personal study plugin"},
+  "keywords": ["AWS", "certification", "exam preparation", "Foundational", "Associate", "Professional", "Specialty", "Business", "study"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "AWS Certification Study Assistant",
+        "shortDescription": "AWS certification study prep",
+        "longDescription": "Assistente modular para preparação das certificações AWS. Apresenta o catálogo oficial de certificações organizado por nível, permite selecionar a prova ativa e separa revisão de questões, resumos, discussão técnica e conhecimento específico por certificação.",
+        "developerName": "Personal study plugin",
+        "category": "Education & Research",
+        "capabilities": [],
+        "defaultPrompt": [
+          "Quero escolher uma certificação AWS para estudar.",
+          "Nesta conversa, meu foco é AWS Certified Security - Specialty (SCS-C03). Revise esta questão:",
+          "Nesta conversa, meu foco é AWS Certified Data Engineer - Associate (DEA-C01). Crie um resumo deste serviço AWS:"
+        ]
+      }
+    }
+  },
+  "skills": "./skills"
+}
