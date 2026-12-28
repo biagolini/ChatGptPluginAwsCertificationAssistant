@@ -1,0 +1,6 @@
+interface:
+  display_name: AWS Certification Study Assistant
+  short_description: AWS certification study assistant
+  default_prompt: Selecione a certificação AWS que será o foco desta conversa e envie sua questão, resumo ou dúvida.
+policy:
+  allow_implicit_invocation: true
